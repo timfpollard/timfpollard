@@ -25,7 +25,6 @@
 ![Simulink](https://img.shields.io/badge/Simulink-0076A8?style=for-the-badge)
 ![SolidWorks](https://img.shields.io/badge/SolidWorks-E1141E?style=for-the-badge)
 ![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
-![Visio](https://img.shields.io/badge/Visio-3955A3?style=for-the-badge)
 
 ![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Google Cloud Document AI](https://img.shields.io/badge/Google_Cloud_Document_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
